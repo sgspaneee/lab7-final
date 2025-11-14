@@ -1,0 +1,17 @@
+config:
+  db_name: "guestbook"
+  mongodb_uri: "mongodb://demo-guestbook-database-database:27017"
+
+replicaCount: 2
+
+image:
+  repository: phico/backend
+  tag: "2.0"
+
+service:
+  port: 8080
+  type: ClusterIP
+
+ingress:
+  host: "backend.globomantics.local"
+

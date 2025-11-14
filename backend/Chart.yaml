@@ -1,0 +1,7 @@
+apiVersion: v2
+name: backend
+description: Globomantics backend Helm chart
+type: application
+version: 1.0.0
+appVersion: "2.0"
+

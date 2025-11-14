@@ -1,0 +1,18 @@
+config:
+  guestbook_name: "Guestbook"
+  backend_uri: "http://demo-guestbook-backend:8080"
+
+replicaCount: 3
+
+image:
+  repository: nginx
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  port: 80
+  type: ClusterIP
+
+ingress:
+  host: "frontend.globomantics.local"
+
